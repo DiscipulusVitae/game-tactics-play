@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <radialGradient id="gtGlow" cx="50%" cy="50%" r="55%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#0a1017" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="tileFill" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1a2736" />
+      <stop offset="100%" stop-color="#101823" />
+    </linearGradient>
+    <linearGradient id="cyanShield" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#7dd3fc" />
+      <stop offset="50%" stop-color="#38bdf8" />
+      <stop offset="100%" stop-color="#0284c7" />
+    </linearGradient>
+    <linearGradient id="goldCore" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fde68a" />
+      <stop offset="100%" stop-color="#f59e0b" />
+    </linearGradient>
+  </defs>
+
+  <!-- Rounded icon tile for tabs & transparent launchers -->
+  <rect width="512" height="512" rx="96" fill="#0a1017" />
+  <circle cx="256" cy="256" r="210" fill="url(#gtGlow)" />
+
+  <!-- Tactical cell container inside ~74% safe zone (72..440) -->
+  <rect x="76" y="76" width="360" height="360" rx="56" fill="url(#tileFill)" stroke="#263547" stroke-width="8" />
+
+  <!-- Subtle internal 2x2 grid lines -->
+  <line x1="256" y1="96" x2="256" y2="416" stroke="#223244" stroke-width="4" />
+  <line x1="96" y1="256" x2="416" y2="256" stroke="#223244" stroke-width="4" />
+
+  <!-- Gold corner tactical target brackets -->
+  <path d="M124 164 L124 124 L164 124" fill="none" stroke="#fbbf24" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M348 124 L388 124 L388 164" fill="none" stroke="#fbbf24" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M124 348 L124 388 L164 388" fill="none" stroke="#fbbf24" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M348 388 L388 388 L388 348" fill="none" stroke="#fbbf24" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" />
+
+  <!-- Bold geometric cyan tactical shield / diamond reticle -->
+  <polygon points="256,126 374,244 256,386 138,244" fill="#0c1826" stroke="url(#cyanShield)" stroke-width="16" stroke-linejoin="round" />
+  <polygon points="256,162 338,244 256,348 174,244" fill="none" stroke="#38bdf8" stroke-opacity="0.45" stroke-width="5" stroke-linejoin="round" />
+
+  <!-- Golden relay beacon core -->
+  <polygon points="256,204 302,250 256,296 210,250" fill="url(#goldCore)" />
+  <circle cx="256" cy="250" r="14" fill="#0a1017" />
+  <circle cx="256" cy="250" r="7" fill="#fde68a" />
+</svg>
